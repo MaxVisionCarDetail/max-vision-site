@@ -41,12 +41,10 @@
   margin: 5px 0;
 }
 
-.footer-detail p {
+.footer-detail p,
+.footer-detail a {
   font-size: 0.95rem;
   margin: 5px 0;
-}
-
-.footer-detail a {
   color: #fff;
   text-decoration: none;
 }
@@ -73,9 +71,7 @@
 
 .footer-social a {
   color: #fff;
-  /* Icon color */
   font-size: 1.4rem;
-  /* Icon size */
   transition: color 0.3s ease;
 }
 
@@ -101,7 +97,8 @@
     margin: 0.4rem 0;
   }
 
-  .footer-detail p {
+  .footer-detail p,
+  .footer-detail a {
     font-size: 0.7rem;
   }
 
@@ -118,7 +115,7 @@
   .footer-social {
     justify-content: center;
     margin-top: 15px;
-    gap:5vw;
+    gap: 5vw;
   }
 
   .footer-social a {

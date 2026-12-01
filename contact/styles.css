@@ -33,6 +33,13 @@
   margin-right: 15px;
 }
 
+.contact-info-paragraph a,
+a.contact-info-paragraph {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
 .working-hours>h5 {
   font-weight: 800;
 }
